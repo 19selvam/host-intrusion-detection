@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Intrusion Detection System</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2>🔐 Intrusion Detection System</h2>
+
+      <!-- File Upload -->
+      <input type="file" id="fileInput" accept=".txt" />
+
+      <!-- Text Input -->
+      <textarea
+        id="inputText"
+        placeholder="Paste or upload system call sequence..."
+      ></textarea>
+
+      <!-- Model Selection -->
+      <select id="modelSelect">
+        <option value="rf">Random Forest</option>
+        <option value="xgb">XGBoost</option>
+        <option value="lgbm">LightGBM</option>
+      </select>
+
+      <!-- Predict Button -->
+      <button onclick="predict()">Predict</button>
+
+      <!-- Result -->
+      <div id="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
